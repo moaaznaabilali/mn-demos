@@ -1,4 +1,4 @@
-# Moaz Nabil — Odoo Apps Demos
+# MN Apps — Odoo Apps Demos
 
 Public demo artifacts for the `mn_*` Odoo apps listed on
 [apps.odoo.com](https://apps.odoo.com).
